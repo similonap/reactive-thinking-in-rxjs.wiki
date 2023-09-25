@@ -133,7 +133,7 @@ this.showReload$ = // merge show$ & hide$
 ## 9. Toggle polling
 
 - Open `apps/client/src/app/todos/todo.service.ts`
-- In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
+- In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `isPollingEnabled` to toggle polling.
 - Open your app & enable/disable polling. Notice, that loading the stops/starts right after applying the change.
 
 ## 10. Check settings changes
